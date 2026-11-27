@@ -1,6 +1,8 @@
 LEIA-ME - DETECÇÃO E ANÁLISE DE MOVIMENTO
 ========================================
+
 ALUNOS: Artur Carlo Costa Pádua, Gustavo Jacó
+
 1. DESCRIÇÃO
 
 O programa detectacao_mov.py contempla as seguintes funcionalidades:
