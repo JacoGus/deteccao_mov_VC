@@ -187,3 +187,15 @@ e realça ao mesmo tempo as bordas.
 - Vídeo MP4 não abre:
   Confirme que o arquivo demonstracao.movimento.mp4 foi criado na pasta
   resultados e abra-o com um reprodutor compatível.
+
+
+12. RELATÓRIO E VÍDEO
+
+O relatório com os resultados, análises e comparações de cada questão
+está em relatorio/RELATORIO.md:
+
+  https://github.com/JacoGus/deteccao_mov_VC/blob/main/relatorio/RELATORIO.md
+
+O vídeo demonstrando o funcionamento do programa está no YouTube:
+
+  https://www.youtube.com/watch?v=-mJcPb2hEOg
